@@ -1,0 +1,98 @@
+name: iOS
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+    inputs:
+      upload_testflight:
+        description: Upload naar TestFlight (alleen vanaf main)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+
+concurrency:
+  group: ios-${{ github.ref }}-${{ github.event_name }}-${{ inputs.upload_testflight == true }}
+  cancel-in-progress: ${{ inputs.upload_testflight != true }}
+
+jobs:
+  build:
+    name: Build (simulator)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Xcode en simulator-SDK controleren
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphonesimulator --show-sdk-version
+      - name: XcodeGen installeren
+        run: brew install xcodegen
+      - name: Project genereren
+        run: xcodegen generate
+      - name: Build
+        run: |
+          xcodebuild -project Packr.xcodeproj -scheme Packr \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build
+
+  testflight:
+    name: Upload naar TestFlight
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch' && inputs.upload_testflight
+    runs-on: macos-15
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Xcode en iOS-SDK controleren
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+      - name: API-sleutel klaarzetten
+        env:
+          ASC_KEY_P8_BASE64: ${{ secrets.ASC_KEY_P8_BASE64 }}
+        run: |
+          : "${ASC_KEY_ID:?GitHub Secret ASC_KEY_ID ontbreekt}"
+          : "${ASC_ISSUER_ID:?GitHub Secret ASC_ISSUER_ID ontbreekt}"
+          : "${ASC_KEY_P8_BASE64:?GitHub Secret ASC_KEY_P8_BASE64 ontbreekt}"
+          : "${TEAM_ID:?GitHub Secret APPLE_TEAM_ID ontbreekt}"
+          umask 077
+          printf '%s' "$ASC_KEY_P8_BASE64" | base64 --decode > "$RUNNER_TEMP/packr-auth-key.p8"
+          openssl pkey -in "$RUNNER_TEMP/packr-auth-key.p8" -noout
+      - name: XcodeGen installeren
+        run: brew install xcodegen
+      - name: Project genereren
+        run: xcodegen generate
+      - name: Archiveren
+        run: |
+          xcodebuild -project Packr.xcodeproj -scheme Packr -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath build/Packr.xcarchive \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/packr-auth-key.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            CODE_SIGN_STYLE=Automatic DEVELOPMENT_TEAM="$TEAM_ID" CURRENT_PROJECT_VERSION="$GITHUB_RUN_NUMBER" \
+            archive
+      - name: Exporteren en uploaden
+        run: |
+          plutil -replace teamID -string "$TEAM_ID" ExportOptions.plist
+          xcodebuild -exportArchive -archivePath build/Packr.xcarchive \
+            -exportOptionsPlist ExportOptions.plist -exportPath build/export \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/packr-auth-key.p8" \
+            -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+      - name: API-sleutel verwijderen
+        if: always()
+        run: rm -f -- "$RUNNER_TEMP/packr-auth-key.p8"

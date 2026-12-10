@@ -1,0 +1,31 @@
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcarchive
+
+# XcodeGen: het project wordt gegenereerd uit project.yml
+Packr.xcodeproj/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Geheimen – nooit committen
+*.p8
+*.p12
+*.mobileprovision
+*.cer
+.env
+
+# OS
+.DS_Store
+Thumbs.db

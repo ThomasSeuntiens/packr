@@ -1,0 +1,1172 @@
+[
+ {
+  "id": "snelheid-1",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 60 minuten",
+  "description": "Pak een complete lijst in binnen 60 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 3600
+ },
+ {
+  "id": "snelheid-2",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 45 minuten",
+  "description": "Pak een complete lijst in binnen 45 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 2700
+ },
+ {
+  "id": "snelheid-3",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 30 minuten",
+  "description": "Pak een complete lijst in binnen 30 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 1800
+ },
+ {
+  "id": "snelheid-4",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 25 minuten",
+  "description": "Pak een complete lijst in binnen 25 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 1500
+ },
+ {
+  "id": "snelheid-5",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 20 minuten",
+  "description": "Pak een complete lijst in binnen 20 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 1200
+ },
+ {
+  "id": "snelheid-6",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 15 minuten",
+  "description": "Pak een complete lijst in binnen 15 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 900
+ },
+ {
+  "id": "snelheid-7",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 12 minuten",
+  "description": "Pak een complete lijst in binnen 12 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 720
+ },
+ {
+  "id": "snelheid-8",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 10 minuten",
+  "description": "Pak een complete lijst in binnen 10 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 600
+ },
+ {
+  "id": "snelheid-9",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 7 minuten",
+  "description": "Pak een complete lijst in binnen 7 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 420
+ },
+ {
+  "id": "snelheid-10",
+  "category": "Snelheid",
+  "symbol": "stopwatch.fill",
+  "title": "Pak in 5 minuten",
+  "description": "Pak een complete lijst in binnen 5 minuten met de inpaktimer.",
+  "metric": "fastPack",
+  "target": 300
+ },
+ {
+  "id": "minimalist-1",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 60 items",
+  "description": "Voltooi een reis met maximaal 60 items op je lijst.",
+  "metric": "minimalist",
+  "target": 60
+ },
+ {
+  "id": "minimalist-2",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 50 items",
+  "description": "Voltooi een reis met maximaal 50 items op je lijst.",
+  "metric": "minimalist",
+  "target": 50
+ },
+ {
+  "id": "minimalist-3",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 45 items",
+  "description": "Voltooi een reis met maximaal 45 items op je lijst.",
+  "metric": "minimalist",
+  "target": 45
+ },
+ {
+  "id": "minimalist-4",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 40 items",
+  "description": "Voltooi een reis met maximaal 40 items op je lijst.",
+  "metric": "minimalist",
+  "target": 40
+ },
+ {
+  "id": "minimalist-5",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 35 items",
+  "description": "Voltooi een reis met maximaal 35 items op je lijst.",
+  "metric": "minimalist",
+  "target": 35
+ },
+ {
+  "id": "minimalist-6",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 30 items",
+  "description": "Voltooi een reis met maximaal 30 items op je lijst.",
+  "metric": "minimalist",
+  "target": 30
+ },
+ {
+  "id": "minimalist-7",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 25 items",
+  "description": "Voltooi een reis met maximaal 25 items op je lijst.",
+  "metric": "minimalist",
+  "target": 25
+ },
+ {
+  "id": "minimalist-8",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 20 items",
+  "description": "Voltooi een reis met maximaal 20 items op je lijst.",
+  "metric": "minimalist",
+  "target": 20
+ },
+ {
+  "id": "minimalist-9",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 15 items",
+  "description": "Voltooi een reis met maximaal 15 items op je lijst.",
+  "metric": "minimalist",
+  "target": 15
+ },
+ {
+  "id": "minimalist-10",
+  "category": "Minimalist",
+  "symbol": "leaf.fill",
+  "title": "Minimalist met 10 items",
+  "description": "Voltooi een reis met maximaal 10 items op je lijst.",
+  "metric": "minimalist",
+  "target": 10
+ },
+ {
+  "id": "lichtgewicht-1",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 23 kg",
+  "description": "Voltooi een reis met je koffer onder 23 kg (schatting).",
+  "metric": "light",
+  "target": 23
+ },
+ {
+  "id": "lichtgewicht-2",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 21 kg",
+  "description": "Voltooi een reis met je koffer onder 21 kg (schatting).",
+  "metric": "light",
+  "target": 21
+ },
+ {
+  "id": "lichtgewicht-3",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 19 kg",
+  "description": "Voltooi een reis met je koffer onder 19 kg (schatting).",
+  "metric": "light",
+  "target": 19
+ },
+ {
+  "id": "lichtgewicht-4",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 17 kg",
+  "description": "Voltooi een reis met je koffer onder 17 kg (schatting).",
+  "metric": "light",
+  "target": 17
+ },
+ {
+  "id": "lichtgewicht-5",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 15 kg",
+  "description": "Voltooi een reis met je koffer onder 15 kg (schatting).",
+  "metric": "light",
+  "target": 15
+ },
+ {
+  "id": "lichtgewicht-6",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 13 kg",
+  "description": "Voltooi een reis met je koffer onder 13 kg (schatting).",
+  "metric": "light",
+  "target": 13
+ },
+ {
+  "id": "lichtgewicht-7",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 12 kg",
+  "description": "Voltooi een reis met je koffer onder 12 kg (schatting).",
+  "metric": "light",
+  "target": 12
+ },
+ {
+  "id": "lichtgewicht-8",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 10 kg",
+  "description": "Voltooi een reis met je koffer onder 10 kg (schatting).",
+  "metric": "light",
+  "target": 10
+ },
+ {
+  "id": "lichtgewicht-9",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 8 kg",
+  "description": "Voltooi een reis met je koffer onder 8 kg (schatting).",
+  "metric": "light",
+  "target": 8
+ },
+ {
+  "id": "lichtgewicht-10",
+  "category": "Lichtgewicht",
+  "symbol": "scalemass.fill",
+  "title": "Houd je koffer onder 7 kg",
+  "description": "Voltooi een reis met je koffer onder 7 kg (schatting).",
+  "metric": "light",
+  "target": 7
+ },
+ {
+  "id": "wereldreiziger-1",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "1 land",
+  "description": "Plan reizen naar 1 verschillende landen.",
+  "metric": "countries",
+  "target": 1
+ },
+ {
+  "id": "wereldreiziger-2",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "2 landen",
+  "description": "Plan reizen naar 2 verschillende landen.",
+  "metric": "countries",
+  "target": 2
+ },
+ {
+  "id": "wereldreiziger-3",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "3 landen",
+  "description": "Plan reizen naar 3 verschillende landen.",
+  "metric": "countries",
+  "target": 3
+ },
+ {
+  "id": "wereldreiziger-4",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "4 landen",
+  "description": "Plan reizen naar 4 verschillende landen.",
+  "metric": "countries",
+  "target": 4
+ },
+ {
+  "id": "wereldreiziger-5",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "5 landen",
+  "description": "Plan reizen naar 5 verschillende landen.",
+  "metric": "countries",
+  "target": 5
+ },
+ {
+  "id": "wereldreiziger-6",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "7 landen",
+  "description": "Plan reizen naar 7 verschillende landen.",
+  "metric": "countries",
+  "target": 7
+ },
+ {
+  "id": "wereldreiziger-7",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "10 landen",
+  "description": "Plan reizen naar 10 verschillende landen.",
+  "metric": "countries",
+  "target": 10
+ },
+ {
+  "id": "wereldreiziger-8",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "12 landen",
+  "description": "Plan reizen naar 12 verschillende landen.",
+  "metric": "countries",
+  "target": 12
+ },
+ {
+  "id": "wereldreiziger-9",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "15 landen",
+  "description": "Plan reizen naar 15 verschillende landen.",
+  "metric": "countries",
+  "target": 15
+ },
+ {
+  "id": "wereldreiziger-10",
+  "category": "Wereldreiziger",
+  "symbol": "globe.europe.africa.fill",
+  "title": "20 landen",
+  "description": "Plan reizen naar 20 verschillende landen.",
+  "metric": "countries",
+  "target": 20
+ },
+ {
+  "id": "planner-1",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "1 reis gepland",
+  "description": "Maak in totaal 1 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 1
+ },
+ {
+  "id": "planner-2",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "2 reizen gepland",
+  "description": "Maak in totaal 2 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 2
+ },
+ {
+  "id": "planner-3",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "3 reizen gepland",
+  "description": "Maak in totaal 3 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 3
+ },
+ {
+  "id": "planner-4",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "5 reizen gepland",
+  "description": "Maak in totaal 5 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 5
+ },
+ {
+  "id": "planner-5",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "8 reizen gepland",
+  "description": "Maak in totaal 8 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 8
+ },
+ {
+  "id": "planner-6",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "10 reizen gepland",
+  "description": "Maak in totaal 10 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 10
+ },
+ {
+  "id": "planner-7",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "15 reizen gepland",
+  "description": "Maak in totaal 15 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 15
+ },
+ {
+  "id": "planner-8",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "20 reizen gepland",
+  "description": "Maak in totaal 20 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 20
+ },
+ {
+  "id": "planner-9",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "30 reizen gepland",
+  "description": "Maak in totaal 30 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 30
+ },
+ {
+  "id": "planner-10",
+  "category": "Planner",
+  "symbol": "calendar",
+  "title": "50 reizen gepland",
+  "description": "Maak in totaal 50 reizen aan.",
+  "metric": "tripsCreated",
+  "target": 50
+ },
+ {
+  "id": "afmaker-1",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "1 keer 100%",
+  "description": "Pak 1 reis volledig in.",
+  "metric": "tripsCompleted",
+  "target": 1
+ },
+ {
+  "id": "afmaker-2",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "2 keer 100%",
+  "description": "Pak 2 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 2
+ },
+ {
+  "id": "afmaker-3",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "3 keer 100%",
+  "description": "Pak 3 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 3
+ },
+ {
+  "id": "afmaker-4",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "5 keer 100%",
+  "description": "Pak 5 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 5
+ },
+ {
+  "id": "afmaker-5",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "7 keer 100%",
+  "description": "Pak 7 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 7
+ },
+ {
+  "id": "afmaker-6",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "10 keer 100%",
+  "description": "Pak 10 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 10
+ },
+ {
+  "id": "afmaker-7",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "15 keer 100%",
+  "description": "Pak 15 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 15
+ },
+ {
+  "id": "afmaker-8",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "20 keer 100%",
+  "description": "Pak 20 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 20
+ },
+ {
+  "id": "afmaker-9",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "25 keer 100%",
+  "description": "Pak 25 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 25
+ },
+ {
+  "id": "afmaker-10",
+  "category": "Afmaker",
+  "symbol": "checkmark.seal.fill",
+  "title": "40 keer 100%",
+  "description": "Pak 40 reizen volledig in.",
+  "metric": "tripsCompleted",
+  "target": 40
+ },
+ {
+  "id": "lange-reis-1",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "3 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 3 dagen.",
+  "metric": "longTrip",
+  "target": 3
+ },
+ {
+  "id": "lange-reis-2",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "5 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 5 dagen.",
+  "metric": "longTrip",
+  "target": 5
+ },
+ {
+  "id": "lange-reis-3",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "7 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 7 dagen.",
+  "metric": "longTrip",
+  "target": 7
+ },
+ {
+  "id": "lange-reis-4",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "10 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 10 dagen.",
+  "metric": "longTrip",
+  "target": 10
+ },
+ {
+  "id": "lange-reis-5",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "14 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 14 dagen.",
+  "metric": "longTrip",
+  "target": 14
+ },
+ {
+  "id": "lange-reis-6",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "18 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 18 dagen.",
+  "metric": "longTrip",
+  "target": 18
+ },
+ {
+  "id": "lange-reis-7",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "21 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 21 dagen.",
+  "metric": "longTrip",
+  "target": 21
+ },
+ {
+  "id": "lange-reis-8",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "28 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 28 dagen.",
+  "metric": "longTrip",
+  "target": 28
+ },
+ {
+  "id": "lange-reis-9",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "35 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 35 dagen.",
+  "metric": "longTrip",
+  "target": 35
+ },
+ {
+  "id": "lange-reis-10",
+  "category": "Lange reis",
+  "symbol": "airplane.departure",
+  "title": "60 dagen weg",
+  "description": "Pak volledig in voor een reis van minimaal 60 dagen.",
+  "metric": "longTrip",
+  "target": 60
+ },
+ {
+  "id": "avonturier-1",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "1x wandelen",
+  "description": "Plan 1 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 1
+ },
+ {
+  "id": "avonturier-2",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "2x wandelen",
+  "description": "Plan 2 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 2
+ },
+ {
+  "id": "avonturier-3",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "3x wandelen",
+  "description": "Plan 3 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 3
+ },
+ {
+  "id": "avonturier-4",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "4x wandelen",
+  "description": "Plan 4 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 4
+ },
+ {
+  "id": "avonturier-5",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "5x wandelen",
+  "description": "Plan 5 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 5
+ },
+ {
+  "id": "avonturier-6",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "6x wandelen",
+  "description": "Plan 6 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 6
+ },
+ {
+  "id": "avonturier-7",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "8x wandelen",
+  "description": "Plan 8 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 8
+ },
+ {
+  "id": "avonturier-8",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "10x wandelen",
+  "description": "Plan 10 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 10
+ },
+ {
+  "id": "avonturier-9",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "12x wandelen",
+  "description": "Plan 12 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 12
+ },
+ {
+  "id": "avonturier-10",
+  "category": "Avonturier",
+  "symbol": "figure.hiking",
+  "title": "15x wandelen",
+  "description": "Plan 15 reizen met wandelen als activiteit.",
+  "metric": "activity:hiking",
+  "target": 15
+ },
+ {
+  "id": "strandganger-1",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "1x naar het strand",
+  "description": "Plan 1 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 1
+ },
+ {
+  "id": "strandganger-2",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "2x naar het strand",
+  "description": "Plan 2 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 2
+ },
+ {
+  "id": "strandganger-3",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "3x naar het strand",
+  "description": "Plan 3 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 3
+ },
+ {
+  "id": "strandganger-4",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "4x naar het strand",
+  "description": "Plan 4 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 4
+ },
+ {
+  "id": "strandganger-5",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "5x naar het strand",
+  "description": "Plan 5 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 5
+ },
+ {
+  "id": "strandganger-6",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "6x naar het strand",
+  "description": "Plan 6 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 6
+ },
+ {
+  "id": "strandganger-7",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "8x naar het strand",
+  "description": "Plan 8 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 8
+ },
+ {
+  "id": "strandganger-8",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "10x naar het strand",
+  "description": "Plan 10 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 10
+ },
+ {
+  "id": "strandganger-9",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "12x naar het strand",
+  "description": "Plan 12 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 12
+ },
+ {
+  "id": "strandganger-10",
+  "category": "Strandganger",
+  "symbol": "beach.umbrella.fill",
+  "title": "15x naar het strand",
+  "description": "Plan 15 reizen met strand als activiteit.",
+  "metric": "activity:beach",
+  "target": 15
+ },
+ {
+  "id": "zakenreiziger-1",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "1 zakenreizen",
+  "description": "Plan 1 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 1
+ },
+ {
+  "id": "zakenreiziger-2",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "2 zakenreizen",
+  "description": "Plan 2 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 2
+ },
+ {
+  "id": "zakenreiziger-3",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "3 zakenreizen",
+  "description": "Plan 3 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 3
+ },
+ {
+  "id": "zakenreiziger-4",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "4 zakenreizen",
+  "description": "Plan 4 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 4
+ },
+ {
+  "id": "zakenreiziger-5",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "5 zakenreizen",
+  "description": "Plan 5 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 5
+ },
+ {
+  "id": "zakenreiziger-6",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "6 zakenreizen",
+  "description": "Plan 6 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 6
+ },
+ {
+  "id": "zakenreiziger-7",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "8 zakenreizen",
+  "description": "Plan 8 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 8
+ },
+ {
+  "id": "zakenreiziger-8",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "10 zakenreizen",
+  "description": "Plan 10 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 10
+ },
+ {
+  "id": "zakenreiziger-9",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "12 zakenreizen",
+  "description": "Plan 12 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 12
+ },
+ {
+  "id": "zakenreiziger-10",
+  "category": "Zakenreiziger",
+  "symbol": "briefcase.fill",
+  "title": "15 zakenreizen",
+  "description": "Plan 15 zakelijke reizen.",
+  "metric": "activity:business",
+  "target": 15
+ },
+ {
+  "id": "fotograaf-1",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "1 fotoreizen",
+  "description": "Plan 1 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 1
+ },
+ {
+  "id": "fotograaf-2",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "2 fotoreizen",
+  "description": "Plan 2 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 2
+ },
+ {
+  "id": "fotograaf-3",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "3 fotoreizen",
+  "description": "Plan 3 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 3
+ },
+ {
+  "id": "fotograaf-4",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "4 fotoreizen",
+  "description": "Plan 4 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 4
+ },
+ {
+  "id": "fotograaf-5",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "5 fotoreizen",
+  "description": "Plan 5 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 5
+ },
+ {
+  "id": "fotograaf-6",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "6 fotoreizen",
+  "description": "Plan 6 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 6
+ },
+ {
+  "id": "fotograaf-7",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "8 fotoreizen",
+  "description": "Plan 8 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 8
+ },
+ {
+  "id": "fotograaf-8",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "10 fotoreizen",
+  "description": "Plan 10 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 10
+ },
+ {
+  "id": "fotograaf-9",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "12 fotoreizen",
+  "description": "Plan 12 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 12
+ },
+ {
+  "id": "fotograaf-10",
+  "category": "Fotograaf",
+  "symbol": "camera.fill",
+  "title": "15 fotoreizen",
+  "description": "Plan 15 reizen met fotografie als activiteit.",
+  "metric": "activity:photography",
+  "target": 15
+ },
+ {
+  "id": "vergeetcheck-1",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "1x alles gecheckt",
+  "description": "Rond de vergeetcheck 1 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 1
+ },
+ {
+  "id": "vergeetcheck-2",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "2x alles gecheckt",
+  "description": "Rond de vergeetcheck 2 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 2
+ },
+ {
+  "id": "vergeetcheck-3",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "3x alles gecheckt",
+  "description": "Rond de vergeetcheck 3 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 3
+ },
+ {
+  "id": "vergeetcheck-4",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "4x alles gecheckt",
+  "description": "Rond de vergeetcheck 4 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 4
+ },
+ {
+  "id": "vergeetcheck-5",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "5x alles gecheckt",
+  "description": "Rond de vergeetcheck 5 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 5
+ },
+ {
+  "id": "vergeetcheck-6",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "7x alles gecheckt",
+  "description": "Rond de vergeetcheck 7 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 7
+ },
+ {
+  "id": "vergeetcheck-7",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "10x alles gecheckt",
+  "description": "Rond de vergeetcheck 10 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 10
+ },
+ {
+  "id": "vergeetcheck-8",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "12x alles gecheckt",
+  "description": "Rond de vergeetcheck 12 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 12
+ },
+ {
+  "id": "vergeetcheck-9",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "15x alles gecheckt",
+  "description": "Rond de vergeetcheck 15 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 15
+ },
+ {
+  "id": "vergeetcheck-10",
+  "category": "Vergeetcheck",
+  "symbol": "checkmark.shield.fill",
+  "title": "20x alles gecheckt",
+  "description": "Rond de vergeetcheck 20 keer volledig af.",
+  "metric": "forgetChecks",
+  "target": 20
+ },
+ {
+  "id": "kofferscanner-1",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "1 scan",
+  "description": "Scan je koffer 1 keer met de camera.",
+  "metric": "scans",
+  "target": 1
+ },
+ {
+  "id": "kofferscanner-2",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "2 scans",
+  "description": "Scan je koffer 2 keer met de camera.",
+  "metric": "scans",
+  "target": 2
+ },
+ {
+  "id": "kofferscanner-3",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "3 scans",
+  "description": "Scan je koffer 3 keer met de camera.",
+  "metric": "scans",
+  "target": 3
+ },
+ {
+  "id": "kofferscanner-4",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "5 scans",
+  "description": "Scan je koffer 5 keer met de camera.",
+  "metric": "scans",
+  "target": 5
+ },
+ {
+  "id": "kofferscanner-5",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "7 scans",
+  "description": "Scan je koffer 7 keer met de camera.",
+  "metric": "scans",
+  "target": 7
+ },
+ {
+  "id": "kofferscanner-6",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "10 scans",
+  "description": "Scan je koffer 10 keer met de camera.",
+  "metric": "scans",
+  "target": 10
+ },
+ {
+  "id": "kofferscanner-7",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "15 scans",
+  "description": "Scan je koffer 15 keer met de camera.",
+  "metric": "scans",
+  "target": 15
+ },
+ {
+  "id": "kofferscanner-8",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "20 scans",
+  "description": "Scan je koffer 20 keer met de camera.",
+  "metric": "scans",
+  "target": 20
+ },
+ {
+  "id": "kofferscanner-9",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "30 scans",
+  "description": "Scan je koffer 30 keer met de camera.",
+  "metric": "scans",
+  "target": 30
+ },
+ {
+  "id": "kofferscanner-10",
+  "category": "Kofferscanner",
+  "symbol": "camera.viewfinder",
+  "title": "50 scans",
+  "description": "Scan je koffer 50 keer met de camera.",
+  "metric": "scans",
+  "target": 50
+ }
+]

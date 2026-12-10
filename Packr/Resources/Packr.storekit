@@ -1,0 +1,34 @@
+{
+  "identifier": "A1B2C3D4",
+  "nonRenewingSubscriptions": [],
+  "subscriptionGroups": [],
+  "products": [
+    {
+      "displayPrice": "5.99",
+      "familyShareable": true,
+      "internalID": "6500000001",
+      "localizations": [
+        {
+          "description": "Ontgrendel alle Pro-functies, eenmalig.",
+          "displayName": "Packr Pro",
+          "locale": "nl_NL"
+        }
+      ],
+      "productID": "nl.packr.app.pro",
+      "referenceName": "Packr Pro",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_applicationInternalID": "",
+    "_developerTeamID": "",
+    "_failTransactionsEnabled": false,
+    "_locale": "nl_NL",
+    "_storefront": "NLD",
+    "_storeKitErrors": []
+  },
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

@@ -1,0 +1,81 @@
+name: Packr
+options:
+  bundleIdPrefix: nl.packr
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: nl
+  createIntermediateGroups: true
+settings:
+  base:
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: ""   # vul je Team ID in (Xcode > Signing & Capabilities)
+packages:
+  ConfettiSwiftUI:
+    url: https://github.com/simibac/ConfettiSwiftUI
+    exactVersion: 2.0.3
+  Pow:
+    url: https://github.com/EmergeTools/Pow
+    exactVersion: 1.0.6
+targets:
+  Packr:
+    type: application
+    platform: iOS
+    sources:
+      - path: Packr
+    dependencies:
+      - package: ConfettiSwiftUI
+      - package: Pow
+      - target: PackrWidget
+    entitlements:
+      path: Packr/Packr.entitlements
+      properties:
+        com.apple.security.application-groups: [group.nl.packr.shared]
+        com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)$(CFBundleIdentifier)
+    info:
+      path: Packr/Info.plist
+      properties:
+        CFBundleDisplayName: Packr
+        CFBundleDevelopmentRegion: nl
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight, UIInterfaceOrientationPortraitUpsideDown]
+        ITSAppUsesNonExemptEncryption: false
+        NSCameraUsageDescription: Packr gebruikt de camera om je koffer te scannen. De foto blijft op je apparaat.
+        NSPhotoLibraryUsageDescription: Kies een foto van je koffer. De foto blijft op je apparaat.
+        NSMicrophoneUsageDescription: Packr gebruikt de microfoon voor stemcommando's zoals "voeg paspoort toe".
+        NSSpeechRecognitionUsageDescription: Je spraak wordt omgezet naar tekst om items aan je lijst toe te voegen.
+        CFBundleURLTypes:
+          - CFBundleURLName: nl.packr.app
+            CFBundleURLSchemes: [packr]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: nl.packr.app
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
+    scheme:
+      storeKitConfiguration: Packr/Resources/Packr.storekit
+  PackrWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: PackrWidget
+      - path: Packr/Design/Theme.swift
+      - path: Packr/Store/SharedSnapshot.swift
+    entitlements:
+      path: PackrWidget/PackrWidget.entitlements
+      properties:
+        com.apple.security.application-groups: [group.nl.packr.shared]
+    info:
+      path: PackrWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Packr
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: nl.packr.app.widget
+        TARGETED_DEVICE_FAMILY: "1,2"
